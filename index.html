@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Storm Camp</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <h1>Storm Camp</h1>
+        <p class="tagline">A tiny retro camp weekend with inside jokes</p>
+        <ul class="controls">
+          <li>Move with <strong>WASD</strong> or <strong>Arrow Keys</strong></li>
+          <li>Press <strong>Space</strong> at camp spots to score points</li>
+          <li>Press <strong>M</strong> to mute or unmute music and sound</li>
+          <li>Avoid bears, coyotes, and keep an eye out for Don M</li>
+        </ul>
+      </section>
+
+      <section class="game-shell">
+        <canvas
+          id="game"
+          width="320"
+          height="240"
+          aria-label="Storm Camp game screen"
+        ></canvas>
+      </section>
+    </main>
+
+    <script type="module" src="./src/game.js"></script>
+  </body>
+</html>
